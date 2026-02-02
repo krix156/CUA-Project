@@ -1,0 +1,37 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Dummy Lab Inventory</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>Dummy Lab Inventory</h1>
+  <p>This page simulates a lab inventory. The agent will scrape this table.</p>
+
+  <table id="inventory-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Lot</th>
+        <th>Quantity</th>
+        <th>Unit</th>
+        <th>Expiry (YYYY-MM-DD)</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for item in items %}
+      <tr>
+        <td class="name">{{ item.name }}</td>
+        <td class="lot">{{ item.lot }}</td>
+        <td class="qty">{{ item.qty }}</td>
+        <td class="unit">{{ item.unit }}</td>
+        <td class="expiry" data-expiry="{{ item.expiry }}">{{ item.expiry }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</body>
+</html>
+

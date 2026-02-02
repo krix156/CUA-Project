@@ -1,0 +1,14 @@
+Scan Time: 20260202_093421
+Source URL: http://127.0.0.1:5000/
+Total reagents scanned: 5
+Expired items: 1
+Expiring in next 7 days: 2
+
+Expired Details:
+ - Acetone (Lot ACE-777) -> 2026-01-31 (-2 day(s))
+
+Expiring Soon Details:
+ - Sodium Chloride (Lot NaCl-001) -> 2026-02-05 (3 day(s))
+ - Tris Buffer (Lot TRIS-042) -> 2026-02-08 (6 day(s))
+
+Urgent: Sodium Chloride (Lot NaCl-001) in 3 day(s)

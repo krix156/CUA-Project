@@ -1,0 +1,7 @@
+
+body { font-family: system-ui, Arial, sans-serif; margin: 2rem; }
+h1 { margin-bottom: 0.5rem; }
+table { border-collapse: collapse; width: 100%; max-width: 900px; }
+th, td { border: 1px solid #ddd; padding: 8px; }
+th { background: #f3f4f6; text-align: left; }
+tbody tr:nth-child(even) { background: #fafafa; }

@@ -1,0 +1,10 @@
+Scan Time: 20260127_142806
+Source URL: http://127.0.0.1:5000/
+Total reagents scanned: 5
+Expiring in next 7 days: 2
+
+Details:
+ - Sodium Chloride (Lot NaCl-001) → 2026-01-30 (3 day(s))
+ - Tris Buffer (Lot TRIS-042) → 2026-02-02 (6 day(s))
+
+Urgent: Sodium Chloride (Lot NaCl-001) in 3 day(s)
